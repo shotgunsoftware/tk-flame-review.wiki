@@ -4,13 +4,8 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v1.0.1
-Improved handling of frame ranges.
-
-# v1.0.0
 First official release.
 
-# v1.0.0
-First official release.
 
 
 
