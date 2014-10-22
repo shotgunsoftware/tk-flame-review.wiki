@@ -6,3 +6,8 @@ questions about a particular release, don't hesitate to contact our support team
 # v1.0.0
 First official release.
 
+# v1.0.0
+First official release.
+
+
+
