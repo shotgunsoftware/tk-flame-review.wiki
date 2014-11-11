@@ -6,8 +6,13 @@ questions about a particular release, don't hesitate to contact our support team
 # v1.0.2
 Tweaks to the user interface based on feedback.
 
+# v1.0.2
+Tweaks to the user interface based on feedback.
+
 # v1.0.1
 First official release.
+
+
 
 
 
