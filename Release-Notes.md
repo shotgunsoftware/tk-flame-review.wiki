@@ -4,7 +4,7 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v1.0.3
-No longer shows a preset compatibility warnings.
+No longer shows preset compatibility warnings.
 
 # v1.0.2
 Tweaks to the user interface based on feedback.
