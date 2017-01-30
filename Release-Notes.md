@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.1.3
+**2017-Jan-30**
+
+Fix Submit for Shotgun Review when overriding python hook path
+
 # v1.1.2
 **2017-Jan-23**
 
@@ -40,6 +45,8 @@ Tweaks to the user interface based on feedback.
 
 # v1.0.1
 First official release.
+
+
 
 
 
