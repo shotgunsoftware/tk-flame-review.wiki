@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.2.0
+**2018-May-17**
+
+Support for QT 5.9 / Support for Movie Assets
+
 # v1.1.6
 **2018-Apr-26**
 
@@ -60,6 +65,8 @@ Tweaks to the user interface based on feedback.
 
 # v1.0.1
 First official release.
+
+
 
 
 
