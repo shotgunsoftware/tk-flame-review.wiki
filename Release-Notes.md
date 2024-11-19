@@ -4,7 +4,7 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v1.5.3
-**2025-Nove-19**
+**2025-Nov-19**
 
 Drop compatibility with Python 2
 
